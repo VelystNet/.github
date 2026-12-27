@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 440" width="580" height="440" fill="none">
+  <defs>
+    <!-- Dark left arm gradient (matched to VelystNet brand mark) -->
+    <linearGradient id="velyst-dark-arm" x1="80" y1="10" x2="260" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#565D66"/>
+      <stop offset="45%" stop-color="#2C323B"/>
+      <stop offset="100%" stop-color="#171C23"/>
+    </linearGradient>
+
+    <!-- Bottom blue teardrop gradient -->
+    <linearGradient id="velyst-blue-drop" x1="280" y1="190" x2="310" y2="425" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DAE8FF"/>
+      <stop offset="42%" stop-color="#9BBEFF"/>
+      <stop offset="100%" stop-color="#5B95FF"/>
+    </linearGradient>
+
+    <!-- Top-right detached blue wing gradient -->
+    <linearGradient id="velyst-blue-wing" x1="360" y1="20" x2="555" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7EACFF"/>
+      <stop offset="55%" stop-color="#A8C9FF"/>
+      <stop offset="100%" stop-color="#C6DDFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left main slanted arm (charcoal slate) -->
+  <path d="M 38 10
+           H 146
+           C 175 10 198 25 212 49
+           L 368 308
+           C 385 336 382 372 361 397
+           C 340 421 308 432 277 428
+           C 246 424 220 404 205 376
+           L 17 44
+           C 7 27 19 10 38 10 Z"
+        fill="url(#velyst-dark-arm)"/>
+
+  <!-- Bottom luminous blue teardrop overlapping the base of the left arm -->
+  <path d="M 297 192
+           L 368 308
+           C 387 340 379 381 353 405
+           C 327 430 286 437 252 421
+           C 217 405 198 369 207 332
+           C 210 321 215 310 222 300
+           L 297 192 Z"
+        fill="url(#velyst-blue-drop)"/>
+
+  <!-- Top-right floating blue wing -->
+  <path d="M 418 10
+           H 548
+           C 565 10 574 28 564 42
+           L 446 205
+           C 438 216 421 216 413 204
+           L 364 123
+           C 349 98 350 67 366 43
+           C 378 23 397 10 418 10 Z"
+        fill="url(#velyst-blue-wing)"/>
+</svg>
