@@ -65,20 +65,6 @@ VelystNet approaches modern operations as a single connected control loop:
 
 ---
 
-### Projects
-
-> Active repositories and open-source releases live in [VelystNet Repositories](https://github.com/orgs/VelystNet/repositories).
-
-| Project | Domain | Description | Status |
-| :--- | :--- | :--- | :--- |
-| **[VelystNet Core](https://github.com/orgs/VelystNet/repositories)** | `Network Infra` | Core networking, edge routing, and private connectivity tooling. | `In Progress` |
-| **[VelystNet Agents](https://github.com/orgs/VelystNet/repositories)** | `AI Agents` | Autonomous agent frameworks and operational workflow engines. | `In Progress` |
-| **[VelystNet Deploy](https://github.com/orgs/VelystNet/repositories)** | `Deployment` | Declarative provisioning, CI/CD pipelines, and runtime orchestration. | `In Progress` |
-
-<!-- Replace the rows above with direct links to your repositories as they are published. -->
-
----
-
 ### Engineering Principles
 
 - **Programmable by default** — Infrastructure, policies, and deployments are versioned, reviewable, and reproducible.

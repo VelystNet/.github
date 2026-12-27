@@ -65,20 +65,6 @@
 
 ---
 
-### 精選專案
-
-> 所有公開專案與最新釋出版本皆收錄於 [VelystNet 專案列表](https://github.com/orgs/VelystNet/repositories)。
-
-| 專案名稱 | 所屬領域 | 簡介 | 狀態 |
-| :--- | :--- | :--- | :--- |
-| **[VelystNet Core](https://github.com/orgs/VelystNet/repositories)** | `網路基礎設施` | 核心網路連線、邊緣路由與私有通道基礎工具。 | `開發中` |
-| **[VelystNet Agents](https://github.com/orgs/VelystNet/repositories)** | `AI Agent` | 自主代理框架與維運自動化工作流引擎。 | `開發中` |
-| **[VelystNet Deploy](https://github.com/orgs/VelystNet/repositories)** | `自動化部署` | 宣告式環境配置、CI/CD 管線與執行期部署工具。 | `開發中` |
-
-<!-- 待各專案公開後，可直接將上方連結替換為對應的 Repository 網址。 -->
-
----
-
 ### 工程原則
 
 - **預設可程式化** — 網路拓撲、存取策略與部署流程皆以程式碼管理，可審查、可追蹤、可重現。
